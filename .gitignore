@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+dist/
+build/
+*.egg
+.agent-work-history/
+.claude/settings.local.json
+.palsync/
+.palsync.usage.json
